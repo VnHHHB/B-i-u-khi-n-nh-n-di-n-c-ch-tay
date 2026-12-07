@@ -1,0 +1,9 @@
+#pragma once
+
+#define WIFI_SSID "YOUR_WIFI_OR_4G_HOTSPOT"
+#define WIFI_PASSWORD "YOUR_WIFI_PASSWORD"
+
+#define MQTT_HOST "YOUR_MQTT_BROKER_HOST"
+#define MQTT_PORT 1883
+#define MQTT_USERNAME ""
+#define MQTT_PASSWORD ""

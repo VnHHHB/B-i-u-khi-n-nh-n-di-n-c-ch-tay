@@ -1,0 +1,10 @@
+config.local.json
+.env
+firmware/esp32_car/secrets.h
+build/
+build-*/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
